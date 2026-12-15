@@ -1,6 +1,11 @@
 <div align="center">
 
-# ESDB: Native application state and durable storage for Adobe tooling
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-hero/hero-still.svg">
+  <img src="assets/readme-hero/hero.svg" alt="ESDB. Durable state. Native storage. A rotating journal travels across a stratified database stack and resolves into persistent blocks." width="100%">
+</picture>
+
+Native application state and durable storage for Adobe tooling
 
 ### SQLite-backed Runtime + two optional Store layers + ESABI ExternalObject adapter
 

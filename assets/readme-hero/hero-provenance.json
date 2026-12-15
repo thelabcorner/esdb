@@ -1,0 +1,91 @@
+{
+  "repo": "esdb",
+  "title": "ESDB",
+  "subtitle": "Durable state. Native storage.",
+  "description": "A rotating journal travels across a stratified database stack and resolves into persistent blocks.",
+  "versions": {
+    "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
+    "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
+  },
+  "viewBox": [
+    0,
+    0,
+    1200,
+    400
+  ],
+  "duration": 8000,
+  "fps": 16,
+  "svgSha256": "2d5d29013ae042f79fd811757b6e0eb3e3e57c571911e1d42bc1b07703955ea3",
+  "stillSha256": "7dec7e8622c9c62f6a57d59b383e26b4b5efec2ec3201800619f51c245f01695",
+  "sieveReport": {
+    "strategy": "hybrid",
+    "objective": "playback",
+    "width": 216,
+    "height": 156,
+    "columns": 216,
+    "rows": 156,
+    "cells": 33696,
+    "intervals": 128,
+    "sampleCount": 4346784,
+    "durationMs": 8000,
+    "fps": 16,
+    "bytes": 1376664,
+    "staticCells": 25580,
+    "dynamicCells": 8116,
+    "changedCells": 46380,
+    "loopSeamCells": 0,
+    "cohorts": 4199,
+    "tracks": 295,
+    "paths": 296,
+    "geometryCopies": 47312,
+    "selectionScore": 2584984,
+    "candidateBytes": {
+      "cohorts": 1587652,
+      "intervals": 1078890,
+      "dyadic": 1797023,
+      "hybrid": 1376664
+    },
+    "candidateMetrics": {
+      "cohorts": {
+        "bytes": 1587652,
+        "tracks": 4199,
+        "paths": 4200,
+        "geometryCopies": 8116,
+        "score": 18786756
+      },
+      "intervals": {
+        "bytes": 1078890,
+        "tracks": 1534,
+        "paths": 1535,
+        "geometryCopies": 25855,
+        "score": 7362154,
+        "peakVisibleTracks": 347
+      },
+      "dyadic": {
+        "bytes": 1797023,
+        "tracks": 252,
+        "paths": 253,
+        "geometryCopies": 63262,
+        "score": 2829215,
+        "peakVisibleTracks": 7
+      },
+      "hybrid": {
+        "bytes": 1376664,
+        "tracks": 295,
+        "paths": 296,
+        "geometryCopies": 47312,
+        "score": 2584984,
+        "peakVisibleTracks": 29
+      }
+    },
+    "skippedCandidates": [
+      "frames"
+    ],
+    "skipReasons": {
+      "frames": "byte lower bound"
+    },
+    "frameError": "zero at sampled grid states",
+    "continuousError": "not certified"
+  },
+  "phasorReport": null
+}
