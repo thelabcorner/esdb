@@ -83,7 +83,7 @@ $probe = @"
     var sqliteVersion = ESDB.sqliteVersion();
     requireValue(esdbVersion == "0.2.2", "unexpected ESDB version");
     requireValue(sqliteVersion == "3.53.4", "unexpected SQLite version");
-    requireValue(ESDB.abiVersion() == 2, "unexpected ESDB ABI version");
+    requireValue(ESDB.abiVersion() == 3, "unexpected ESDB ABI version");
     requireValue(ESDB.handleCount() == 0, "initial handle count is not zero");
 
     var dbFile = new File('$dbPathJs');
