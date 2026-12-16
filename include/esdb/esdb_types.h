@@ -20,7 +20,7 @@ extern "C" {
 
 #define ESDB_VERSION_MAJOR 0u
 #define ESDB_VERSION_MINOR 2u
-#define ESDB_VERSION_PATCH 1u
+#define ESDB_VERSION_PATCH 2u
 #define ESDB_VERSION_STRING "0.2.2"
 
 /*
