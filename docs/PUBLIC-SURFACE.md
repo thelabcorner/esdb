@@ -157,3 +157,7 @@ Exit codes: 0 success, 1 semantic/validation failure, 2 usage error.
 - Foreign keys: exactly 0 or 1
 
 Use the C API or JSX facade for typical integration; generated ORM repositories for relational schemas.
+
+### Structured codec shape compatibility
+
+ARRAY and OBJECT writes reject serialization that changes the root type, including boxed primitives and toJSON returning a different shape. This prevents storing unreadable wire records with ESON 1.4.1. The external codec remains optional and is not vendored. Run node tests/eson-codec-unit.mjs with a sibling ESON build (or ESDB_ESON override); the live test requires a built Release adapter and the sibling COMTool runner.

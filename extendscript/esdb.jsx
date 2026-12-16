@@ -499,10 +499,22 @@ var ESDB = (function () {
         if (typeof text != "string") {
             fail("structured codec stringify() did not return a string");
         }
+        // ESON 1.4 unwraps boxed primitives and honors toJSON. Do not persist
+        // a structured wire type whose serialized root cannot be decoded by it.
+        // Only inspect the first non-JSON-whitespace character; the supplied
+        // strict codec owns grammar validity and serialization semantics.
+        var root = 0;
+        while (root < text.length) {
+            var ch = text.charCodeAt(root);
+            if (ch != 32 && ch != 9 && ch != 10 && ch != 13) break;
+            root++;
+        }
         if (tag == "[object Array]") {
+            if (text.charAt(root) != "[") fail("structured ARRAY codec output must be an array");
             return { lane: "text", type: TYPE_ARRAY, payload: utf8ToHex(text) };
         }
         if (typeof value == "object") {
+            if (text.charAt(root) != "{") fail("structured OBJECT codec output must be an object");
             return { lane: "text", type: TYPE_OBJECT, payload: utf8ToHex(text) };
         }
         fail("unsupported Store value type: " + typeof value);
