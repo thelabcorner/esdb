@@ -1,8 +1,8 @@
 {
   "repo": "esdb",
   "title": "ESDB",
-  "subtitle": "Durable state. Native storage.",
-  "description": "A rotating journal travels across a stratified database stack and resolves into persistent blocks.",
+  "subtitle": "Native state. Durable storage.",
+  "description": "A design state is edited, stored in an illustrative SQLite-backed state record, cleared from the working view, and restored from the same saved record. ESDB supplies persistence, not Illustrator history.",
   "versions": {
     "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
     "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
@@ -13,69 +13,69 @@
     1200,
     400
   ],
-  "duration": 8000,
+  "duration": 10000,
   "fps": 16,
-  "svgSha256": "2d5d29013ae042f79fd811757b6e0eb3e3e57c571911e1d42bc1b07703955ea3",
-  "stillSha256": "7dec7e8622c9c62f6a57d59b383e26b4b5efec2ec3201800619f51c245f01695",
+  "svgSha256": "47e37ae9a0f3cdea1f389ea402e9948fd9f0147f88921784abc692adc4efdbb9",
+  "stillSha256": "cf693a2bb85eb8b1d8675869c2a71c19d638079fbd9033d7768c7b30efdf48fa",
   "sieveReport": {
     "strategy": "hybrid",
     "objective": "playback",
-    "width": 216,
-    "height": 156,
-    "columns": 216,
-    "rows": 156,
-    "cells": 33696,
-    "intervals": 128,
-    "sampleCount": 4346784,
-    "durationMs": 8000,
+    "width": 320,
+    "height": 224,
+    "columns": 320,
+    "rows": 224,
+    "cells": 71680,
+    "intervals": 160,
+    "sampleCount": 11540480,
+    "durationMs": 10000,
     "fps": 16,
-    "bytes": 1376664,
-    "staticCells": 25580,
-    "dynamicCells": 8116,
-    "changedCells": 46380,
+    "bytes": 675225,
+    "staticCells": 61929,
+    "dynamicCells": 9751,
+    "changedCells": 29220,
     "loopSeamCells": 0,
-    "cohorts": 4199,
-    "tracks": 295,
-    "paths": 296,
-    "geometryCopies": 47312,
-    "selectionScore": 2584984,
+    "cohorts": 607,
+    "tracks": 173,
+    "paths": 173,
+    "geometryCopies": 23153,
+    "selectionScore": 1383833,
     "candidateBytes": {
-      "cohorts": 1587652,
-      "intervals": 1078890,
-      "dyadic": 1797023,
-      "hybrid": 1376664
+      "cohorts": 429735,
+      "intervals": 654224,
+      "dyadic": 2404887,
+      "hybrid": 675225
     },
     "candidateMetrics": {
       "cohorts": {
-        "bytes": 1587652,
-        "tracks": 4199,
-        "paths": 4200,
-        "geometryCopies": 8116,
-        "score": 18786756
+        "bytes": 429735,
+        "tracks": 607,
+        "paths": 607,
+        "geometryCopies": 9751,
+        "score": 2916007
       },
       "intervals": {
-        "bytes": 1078890,
-        "tracks": 1534,
-        "paths": 1535,
-        "geometryCopies": 25855,
-        "score": 7362154,
-        "peakVisibleTracks": 347
+        "bytes": 654224,
+        "tracks": 389,
+        "paths": 389,
+        "geometryCopies": 20643,
+        "score": 2247568,
+        "peakVisibleTracks": 149
       },
       "dyadic": {
-        "bytes": 1797023,
-        "tracks": 252,
-        "paths": 253,
-        "geometryCopies": 63262,
-        "score": 2829215,
+        "bytes": 2404887,
+        "tracks": 113,
+        "paths": 113,
+        "geometryCopies": 86426,
+        "score": 2867735,
         "peakVisibleTracks": 7
       },
       "hybrid": {
-        "bytes": 1376664,
-        "tracks": 295,
-        "paths": 296,
-        "geometryCopies": 47312,
-        "score": 2584984,
-        "peakVisibleTracks": 29
+        "bytes": 675225,
+        "tracks": 173,
+        "paths": 173,
+        "geometryCopies": 23153,
+        "score": 1383833,
+        "peakVisibleTracks": 30
       }
     },
     "skippedCandidates": [
@@ -87,5 +87,101 @@
     "frameError": "zero at sampled grid states",
     "continuousError": "not certified"
   },
-  "phasorReport": null
+  "phasorReport": {
+    "status": "exact",
+    "guarantee": "structural-under-preconditions-not-browser-certified",
+    "effects": [
+      {
+        "target": "story-motion-1",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "width",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-4",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      }
+    ],
+    "bytes": 2542
+  },
+  "design": {
+    "revision": 4,
+    "language": "NCM Illustrator-inspired semantic workflow",
+    "conceptualNotProtocolTrace": true,
+    "semanticDescription": "A design state is edited, stored in an illustrative SQLite-backed state record, cleared from the working view, and restored from the same saved record. ESDB supplies persistence, not Illustrator history.",
+    "artboard": [
+      320,
+      224
+    ],
+    "visibleText": "title and subtitle only",
+    "timeline": {
+      "in": [
+        0.23,
+        0.34
+      ],
+      "out": [
+        0.53,
+        0.65
+      ],
+      "event": [
+        0.34,
+        0.46
+      ],
+      "result": [
+        0.65,
+        0.85
+      ]
+    },
+    "proof": {
+      "invariant": "read restores committed geometry; blank working view does not delete saved record"
+    },
+    "stillPhase": 0.6875,
+    "cellPitch": 1
+  }
 }
