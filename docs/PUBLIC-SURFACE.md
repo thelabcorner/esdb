@@ -23,7 +23,7 @@ Callers use the C API for native products, the C++ RAII facade for convenience, 
 - Savepoints and transactions must respect strict parent-before-child lifetime (subscriptions, savepoints, transactions before close).
 
 ## Version
-0.2.1
+0.2.2
 
 ## License
 MIT (LICENSE)

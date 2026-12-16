@@ -1,6 +1,11 @@
 # Changelog
 
-## 0.2.1 - Unreleased
+## 0.2.2 - 2026-12-15
+
+- Reject ARRAY/OBJECT codec output that changes the serialized root type before Store writes, preserving readable typed records with ESON 1.4.1.
+- Add immutable upstream ESON artifact verification and exercise the real codec regression in CI. No Runtime ABI or SQLite change.
+
+## 0.2.1 - 2026-09-26
 
 Runtime contract hardening for downstream production consumers.
 

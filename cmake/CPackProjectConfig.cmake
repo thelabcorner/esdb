@@ -1,4 +1,4 @@
-# Release-archive reproducibility policy for ESDB 0.2.1.
+# Release-archive reproducibility policy for ESDB 0.2.2.
 #
 # CPack's Archive generator honors SOURCE_DATE_EPOCH for ZIP entry timestamps.
 # Keep this epoch tied to the 0.2.x release date (2026-09-25 00:00:00 UTC).

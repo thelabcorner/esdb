@@ -91,6 +91,11 @@ jobs:
           command -v clang++
           clang++ --version
 
+      - name: Verify structured codec with pinned ESON 1.4.1
+        run: |
+          curl --fail --location --retry 3 https://github.com/thelabcorner/eson/releases/download/v1.4.1/ESON.jsx -o "$RUNNER_TEMP/ESON.jsx"
+          ESDB_ESON="$RUNNER_TEMP/ESON.jsx" node tests/eson-codec-unit.mjs
+
       - name: Type-check Drizzle frontend
         run: npm run check --prefix orm/drizzle
 

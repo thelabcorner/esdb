@@ -2,9 +2,13 @@
 
 This ledger preserves historical 0.1.0 evidence and records qualification evidence for current releases. Evidence is intentionally separated by native tests, installed-package consumption, parser/toolchain validation, and live Illustrator execution so one class is never overstated as another.
 
-## 0.2.1 qualification target
+## 0.2.2 qualification target
 
-ESDB 0.2.1 is the current qualification target. It advances the Runtime contract to ABI 3 so WAL autocheckpoint policy is explicit: `ESDB_WAL_AUTOCHECKPOINT_UNCHANGED` preserves SQLite's connection default, zero disables automatic WAL checkpoints, and positive values request an exact page threshold. The installed-package consumer requests the 0.2 compatibility line. A release/tag must not be described as qualified until the cross-platform native, hardening, crash, multiprocess, and installed-package jobs are observed green for the release commit.
+Version 0.2.2 retains ABI 3 and fixes structured codec root-type validation before Store writes. The release gate adds a real pinned ESON 1.4.1 regression, native Store live qualification, and exact-package consumption. The previous qualification policy remains in force.
+
+## 0.2.1 qualification target (historical)
+
+ESDB 0.2.1 was the prior qualification target. It advances the Runtime contract to ABI 3 so WAL autocheckpoint policy is explicit: `ESDB_WAL_AUTOCHECKPOINT_UNCHANGED` preserves SQLite's connection default, zero disables automatic WAL checkpoints, and positive values request an exact page threshold. The installed-package consumer requests the 0.2 compatibility line. A release/tag must not be described as qualified until the cross-platform native, hardening, crash, multiprocess, and installed-package jobs are observed green for the release commit.
 
 ## Historical 0.1.0 evidence
 

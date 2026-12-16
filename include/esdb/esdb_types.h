@@ -21,7 +21,7 @@ extern "C" {
 #define ESDB_VERSION_MAJOR 0u
 #define ESDB_VERSION_MINOR 2u
 #define ESDB_VERSION_PATCH 1u
-#define ESDB_VERSION_STRING "0.2.1"
+#define ESDB_VERSION_STRING "0.2.2"
 
 /*
  * ESDB_ABI_VERSION tracks the binary contract, not the product version. It is
